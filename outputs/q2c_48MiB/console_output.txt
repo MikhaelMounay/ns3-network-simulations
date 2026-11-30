@@ -1,0 +1,37 @@
+$ ./ns3 run "scratch/q2c --maxMiB=48"
+MaxBytes      = 50331648 bytes (48 MiB)
+BytesReceived = 50331648 bytes
+
+FlowMonitor summary
+Flow 10.22.1.2 -> 10.22.6.2
+  Tx packets = 34763, Tx bytes = 52139328
+  Rx packets = 34763, Rx bytes = 52139328
+  Lost packets = 0, loss = 0 %
+  Last packet received at 15.2516 s
+  Average delay = 23.7184 ms
+  Throughput = 29.6845 Mbps
+Flow 10.22.6.2 -> 10.22.1.2
+  Tx packets = 17383, Tx bytes = 903920
+  Rx packets = 17383, Rx bytes = 903920
+  Lost packets = 0, loss = 0 %
+  Last packet received at 15.2395 s
+  Average delay = 12.1061 ms
+  Throughput = 0.515853 Mbps
+
+Packets sent on each router link
+  R1 -> R2 : 0
+  R2 -> R1 : 17383
+  R1 -> R3 : 34763
+  R3 -> R1 : 0
+  R2 -> R3 : 0
+  R3 -> R2 : 0
+  R2 -> R4 : 0
+  R4 -> R2 : 17383
+  R3 -> R5 : 34763
+  R5 -> R3 : 0
+  R4 -> R5 : 0
+  R5 -> R4 : 0
+  R4 -> R6 : 0
+  R6 -> R4 : 17383
+  R5 -> R6 : 34763
+  R6 -> R5 : 0

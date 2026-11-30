@@ -1,0 +1,114 @@
+$ ./ns3 run "scratch/q4_ospf_failure --fastMetric=8 --stopTime=150"
+Slow path cost = 3 x 9 = 27
+Fast path cost = 4 x 8 = 32
+t = 2 s  BytesReceived = 1627552  (6.51021 Mbps)
+t = 4 s  BytesReceived = 6446496  (19.2758 Mbps)
+t = 6 s  BytesReceived = 11266888  (19.2816 Mbps)
+t = 8 s  BytesReceived = 16087280  (19.2816 Mbps)
+t = 10 s  BytesReceived = 20907672  (19.2816 Mbps)
+t = 12 s  BytesReceived = 25728064  (19.2816 Mbps)
+t = 14 s  BytesReceived = 30548456  (19.2816 Mbps)
+t = 16 s  BytesReceived = 35368848  (19.2816 Mbps)
+t = 18 s  *** LINK R3-R5 FAILED ***
+t = 18 s  BytesReceived = 40189240  (19.2816 Mbps)
+t = 20 s  BytesReceived = 45009632  (19.2816 Mbps)
+t = 22 s  BytesReceived = 49830024  (19.2816 Mbps)
+t = 24 s  BytesReceived = 54648968  (19.2758 Mbps)
+t = 26 s  BytesReceived = 59469360  (19.2816 Mbps)
+t = 28 s  BytesReceived = 64289752  (19.2816 Mbps)
+t = 30 s  BytesReceived = 69110144  (19.2816 Mbps)
+t = 32 s  BytesReceived = 73930536  (19.2816 Mbps)
+t = 34 s  BytesReceived = 78750928  (19.2816 Mbps)
+t = 36 s  BytesReceived = 83571320  (19.2816 Mbps)
+t = 38 s  BytesReceived = 88391712  (19.2816 Mbps)
+t = 40 s  BytesReceived = 93212104  (19.2816 Mbps)
+t = 42 s  BytesReceived = 98031048  (19.2758 Mbps)
+t = 43 s  *** LINK R3-R5 RESTORED ***
+t = 44 s  BytesReceived = 102851440  (19.2816 Mbps)
+t = 46 s  BytesReceived = 107671832  (19.2816 Mbps)
+t = 48 s  BytesReceived = 112492224  (19.2816 Mbps)
+t = 50 s  BytesReceived = 117312616  (19.2816 Mbps)
+t = 52 s  BytesReceived = 122133008  (19.2816 Mbps)
+t = 54 s  BytesReceived = 126953400  (19.2816 Mbps)
+t = 56 s  BytesReceived = 131773792  (19.2816 Mbps)
+t = 58 s  BytesReceived = 136594184  (19.2816 Mbps)
+t = 60 s  BytesReceived = 141414576  (19.2816 Mbps)
+t = 62 s  BytesReceived = 146233520  (19.2758 Mbps)
+t = 64 s  BytesReceived = 151053912  (19.2816 Mbps)
+t = 66 s  BytesReceived = 155874304  (19.2816 Mbps)
+t = 68 s  BytesReceived = 160694696  (19.2816 Mbps)
+t = 70 s  BytesReceived = 165515088  (19.2816 Mbps)
+t = 72 s  BytesReceived = 170335480  (19.2816 Mbps)
+t = 74 s  BytesReceived = 175155872  (19.2816 Mbps)
+t = 76 s  BytesReceived = 179976264  (19.2816 Mbps)
+t = 78 s  BytesReceived = 184796656  (19.2816 Mbps)
+t = 80 s  BytesReceived = 189615600  (19.2758 Mbps)
+t = 82 s  BytesReceived = 194435992  (19.2816 Mbps)
+t = 84 s  BytesReceived = 199256384  (19.2816 Mbps)
+t = 86 s  BytesReceived = 204076776  (19.2816 Mbps)
+t = 88 s  BytesReceived = 208897168  (19.2816 Mbps)
+t = 90 s  BytesReceived = 213717560  (19.2816 Mbps)
+t = 92 s  BytesReceived = 218537952  (19.2816 Mbps)
+t = 94 s  BytesReceived = 223358344  (19.2816 Mbps)
+t = 96 s  BytesReceived = 228178736  (19.2816 Mbps)
+t = 98 s  BytesReceived = 232999128  (19.2816 Mbps)
+t = 100 s  BytesReceived = 237818072  (19.2758 Mbps)
+t = 102 s  BytesReceived = 242638464  (19.2816 Mbps)
+t = 104 s  BytesReceived = 247458856  (19.2816 Mbps)
+t = 106 s  BytesReceived = 252279248  (19.2816 Mbps)
+t = 108 s  BytesReceived = 257099640  (19.2816 Mbps)
+t = 110 s  BytesReceived = 261920032  (19.2816 Mbps)
+t = 112 s  BytesReceived = 266740424  (19.2816 Mbps)
+t = 114 s  BytesReceived = 271560816  (19.2816 Mbps)
+t = 116 s  BytesReceived = 276381208  (19.2816 Mbps)
+t = 118 s  BytesReceived = 281200152  (19.2758 Mbps)
+t = 120 s  BytesReceived = 286020544  (19.2816 Mbps)
+t = 122 s  BytesReceived = 290840936  (19.2816 Mbps)
+t = 124 s  BytesReceived = 295661328  (19.2816 Mbps)
+t = 126 s  BytesReceived = 300481720  (19.2816 Mbps)
+t = 128 s  BytesReceived = 305302112  (19.2816 Mbps)
+t = 130 s  BytesReceived = 310122504  (19.2816 Mbps)
+t = 132 s  BytesReceived = 314572800  (17.8012 Mbps)
+t = 134 s  BytesReceived = 314572800  (0 Mbps)
+t = 136 s  BytesReceived = 314572800  (0 Mbps)
+t = 138 s  BytesReceived = 314572800  (0 Mbps)
+t = 140 s  BytesReceived = 314572800  (0 Mbps)
+t = 142 s  BytesReceived = 314572800  (0 Mbps)
+t = 144 s  BytesReceived = 314572800  (0 Mbps)
+t = 146 s  BytesReceived = 314572800  (0 Mbps)
+t = 148 s  BytesReceived = 314572800  (0 Mbps)
+
+MaxBytes      = 314572800 bytes (300 MiB)
+BytesReceived = 314572800 bytes
+
+FlowMonitor summary
+Flow 10.54.1.2 -> 10.54.7.2
+  Tx packets = 217250, Tx bytes = 325869804
+  Rx packets = 217250, Rx bytes = 325869804
+  Lost packets = 0, loss = 0 %
+  Last packet received at 131.876 s
+  Average delay = 38.6739 ms
+  Throughput = 19.9497 Mbps
+Flow 10.54.7.2 -> 10.54.1.2
+  Tx packets = 108626, Tx bytes = 5648556
+  Rx packets = 108626, Rx bytes = 5648556
+  Lost packets = 0, loss = 0 %
+  Last packet received at 131.861 s
+  Average delay = 15.0882 ms
+  Throughput = 0.345927 Mbps
+
+Packets sent on each router link
+  R1 -> R2 : 217250
+  R2 -> R1 : 108626
+  R2 -> R4 : 217250
+  R4 -> R2 : 108626
+  R4 -> R7 : 217250
+  R7 -> R4 : 108626
+  R1 -> R3 : 0
+  R3 -> R1 : 0
+  R3 -> R5 : 0
+  R5 -> R3 : 0
+  R5 -> R6 : 0
+  R6 -> R5 : 0
+  R6 -> R7 : 0
+  R7 -> R6 : 0

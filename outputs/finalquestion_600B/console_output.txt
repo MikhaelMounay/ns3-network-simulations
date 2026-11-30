@@ -1,0 +1,96 @@
+$ ./ns3 run "scratch/finalquestion --size=600"
+UDP echo, packet size 600 bytes, ARP queue 3
+Node: 0, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.1.0       0.0.0.0         255.255.255.0   U     0      -      -   1
+0.0.0.0         10.66.1.1       0.0.0.0         UGS   0      -      -   1
+
+Node: 1, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.1.0       0.0.0.0         255.255.255.0   U     0      -      -   1
+10.66.12.0      0.0.0.0         255.255.255.252 U     0      -      -   2
+10.66.3.0       10.66.12.2      255.255.255.0   UGS   0      -      -   2
+
+Node: 2, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.12.0      0.0.0.0         255.255.255.252 U     0      -      -   1
+10.66.23.0      0.0.0.0         255.255.255.252 U     0      -      -   2
+10.66.1.0       10.66.12.1      255.255.255.0   UGS   0      -      -   1
+10.66.3.0       10.66.23.2      255.255.255.0   UGS   0      -      -   2
+
+Node: 3, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.23.0      0.0.0.0         255.255.255.252 U     0      -      -   1
+10.66.3.0       0.0.0.0         255.255.255.0   U     0      -      -   2
+10.66.1.0       10.66.23.1      255.255.255.0   UGS   0      -      -   1
+
+Node: 4, Time: +1.5s, Local time: +1.5s, Ipv4StaticRouting table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+127.0.0.0       0.0.0.0         255.0.0.0       U     0      -      -   0
+10.66.3.0       0.0.0.0         255.255.255.0   U     0      -      -   1
+0.0.0.0         10.66.3.1       0.0.0.0         UGS   0      -      -   1
+
+2 s  HostA sends: id=0 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +2s client sent 600 bytes to 10.66.3.2 port 9
+2.00113 s  R1 sends: id=0 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+2.00123 s  R2 sends: id=0 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+2.00133 s  R3 sends: id=0 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +2.00445s server received 600 bytes from 10.66.1.2 port 49153
+2.00445 s  HostB sends: id=0 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +2.00445s server sent 600 bytes to 10.66.1.2 port 49153
+2.01058 s  R3 sends: id=0 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+2.01068 s  R2 sends: id=0 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+2.01078 s  R1 sends: id=0 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +2.01991s client received 600 bytes from 10.66.3.2 port 9
+3 s  HostA sends: id=1 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +3s client sent 600 bytes to 10.66.3.2 port 9
+3.0001 s  R1 sends: id=1 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+3.0002 s  R2 sends: id=1 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+3.0003 s  R3 sends: id=1 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +3.00041s server received 600 bytes from 10.66.1.2 port 49153
+3.00041 s  HostB sends: id=1 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +3.00041s server sent 600 bytes to 10.66.1.2 port 49153
+3.00051 s  R3 sends: id=1 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+3.00061 s  R2 sends: id=1 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+3.00071 s  R1 sends: id=1 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +3.00082s client received 600 bytes from 10.66.3.2 port 9
+4 s  HostA sends: id=2 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +4s client sent 600 bytes to 10.66.3.2 port 9
+4.0001 s  R1 sends: id=2 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+4.0002 s  R2 sends: id=2 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+4.0003 s  R3 sends: id=2 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +4.00041s server received 600 bytes from 10.66.1.2 port 49153
+4.00041 s  HostB sends: id=2 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +4.00041s server sent 600 bytes to 10.66.1.2 port 49153
+4.00051 s  R3 sends: id=2 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+4.00061 s  R2 sends: id=2 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+4.00071 s  R1 sends: id=2 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +4.00082s client received 600 bytes from 10.66.3.2 port 9
+5 s  HostA sends: id=3 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +5s client sent 600 bytes to 10.66.3.2 port 9
+5.0001 s  R1 sends: id=3 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+5.0002 s  R2 sends: id=3 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+5.0003 s  R3 sends: id=3 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +5.00041s server received 600 bytes from 10.66.1.2 port 49153
+5.00041 s  HostB sends: id=3 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +5.00041s server sent 600 bytes to 10.66.1.2 port 49153
+5.00051 s  R3 sends: id=3 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+5.00061 s  R2 sends: id=3 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+5.00071 s  R1 sends: id=3 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +5.00082s client received 600 bytes from 10.66.3.2 port 9
+6 s  HostA sends: id=4 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +6s client sent 600 bytes to 10.66.3.2 port 9
+6.0001 s  R1 sends: id=4 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+6.0002 s  R2 sends: id=4 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+6.0003 s  R3 sends: id=4 offset=0 MF=0 length=628  (10.66.1.2 > 10.66.3.2)
+At time +6.00041s server received 600 bytes from 10.66.1.2 port 49153
+6.00041 s  HostB sends: id=4 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +6.00041s server sent 600 bytes to 10.66.1.2 port 49153
+6.00051 s  R3 sends: id=4 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+6.00061 s  R2 sends: id=4 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+6.00071 s  R1 sends: id=4 offset=0 MF=0 length=628  (10.66.3.2 > 10.66.1.2)
+At time +6.00082s client received 600 bytes from 10.66.3.2 port 9

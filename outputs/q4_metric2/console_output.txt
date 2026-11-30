@@ -1,0 +1,97 @@
+$ ./ns3 run scratch/q4_ospf_failure
+Slow path cost = 3 x 9 = 27
+Fast path cost = 4 x 2 = 8
+t = 2 s  BytesReceived = 1907016  (7.62806 Mbps)
+t = 4 s  BytesReceived = 8131968  (24.8998 Mbps)
+t = 6 s  BytesReceived = 14359816  (24.9114 Mbps)
+t = 8 s  BytesReceived = 20581872  (24.8882 Mbps)
+t = 10 s  BytesReceived = 26809720  (24.9114 Mbps)
+t = 12 s  BytesReceived = 33015848  (24.8245 Mbps)
+t = 14 s  BytesReceived = 39250936  (24.9404 Mbps)
+t = 16 s  BytesReceived = 45471544  (24.8824 Mbps)
+t = 18 s  *** LINK R3-R5 FAILED ***
+t = 18 s  BytesReceived = 51710976  (24.9577 Mbps)
+t = 20 s  BytesReceived = 56438696  (18.9109 Mbps)
+t = 22 s  BytesReceived = 61259088  (19.2816 Mbps)
+t = 24 s  BytesReceived = 66079480  (19.2816 Mbps)
+t = 26 s  BytesReceived = 70899872  (19.2816 Mbps)
+t = 28 s  BytesReceived = 75720264  (19.2816 Mbps)
+t = 30 s  BytesReceived = 80540656  (19.2816 Mbps)
+t = 32 s  BytesReceived = 85361048  (19.2816 Mbps)
+t = 34 s  BytesReceived = 90181440  (19.2816 Mbps)
+t = 36 s  BytesReceived = 95001832  (19.2816 Mbps)
+t = 38 s  BytesReceived = 99820776  (19.2758 Mbps)
+t = 40 s  BytesReceived = 104641168  (19.2816 Mbps)
+t = 42 s  BytesReceived = 109461560  (19.2816 Mbps)
+t = 43 s  *** LINK R3-R5 RESTORED ***
+t = 44 s  BytesReceived = 114306568  (19.38 Mbps)
+t = 46 s  BytesReceived = 120308528  (24.0078 Mbps)
+t = 48 s  BytesReceived = 126539272  (24.923 Mbps)
+t = 50 s  BytesReceived = 132758432  (24.8766 Mbps)
+t = 52 s  BytesReceived = 139013792  (25.0214 Mbps)
+t = 54 s  BytesReceived = 145272048  (25.033 Mbps)
+t = 56 s  BytesReceived = 151504240  (24.9288 Mbps)
+t = 58 s  BytesReceived = 157694440  (24.7608 Mbps)
+t = 60 s  BytesReceived = 163910704  (24.8651 Mbps)
+t = 62 s  BytesReceived = 170154480  (24.9751 Mbps)
+t = 64 s  BytesReceived = 176375088  (24.8824 Mbps)
+t = 66 s  BytesReceived = 182610176  (24.9404 Mbps)
+t = 68 s  BytesReceived = 188848160  (24.9519 Mbps)
+t = 70 s  BytesReceived = 195073112  (24.8998 Mbps)
+t = 72 s  BytesReceived = 201341504  (25.0736 Mbps)
+t = 74 s  BytesReceived = 207579488  (24.9519 Mbps)
+t = 76 s  BytesReceived = 213800096  (24.8824 Mbps)
+t = 78 s  BytesReceived = 220040976  (24.9635 Mbps)
+t = 80 s  BytesReceived = 226252896  (24.8477 Mbps)
+t = 82 s  BytesReceived = 232485088  (24.9288 Mbps)
+t = 84 s  BytesReceived = 238714384  (24.9172 Mbps)
+t = 86 s  BytesReceived = 244955264  (24.9635 Mbps)
+t = 88 s  BytesReceived = 251181664  (24.9056 Mbps)
+t = 90 s  BytesReceived = 257455848  (25.0967 Mbps)
+t = 92 s  BytesReceived = 263730032  (25.0967 Mbps)
+t = 94 s  BytesReceived = 269996976  (25.0678 Mbps)
+t = 96 s  BytesReceived = 276269712  (25.0909 Mbps)
+t = 98 s  BytesReceived = 282545344  (25.1025 Mbps)
+t = 100 s  BytesReceived = 288819528  (25.0967 Mbps)
+t = 102 s  BytesReceived = 295102400  (25.1315 Mbps)
+t = 104 s  BytesReceived = 301376584  (25.0967 Mbps)
+t = 106 s  BytesReceived = 307647872  (25.0852 Mbps)
+t = 108 s  BytesReceived = 313920608  (25.0909 Mbps)
+t = 110 s  BytesReceived = 314572800  (2.60877 Mbps)
+t = 112 s  BytesReceived = 314572800  (0 Mbps)
+t = 114 s  BytesReceived = 314572800  (0 Mbps)
+
+MaxBytes      = 314572800 bytes (300 MiB)
+BytesReceived = 314572800 bytes
+
+FlowMonitor summary
+Flow 10.54.1.2 -> 10.54.7.2
+  Tx packets = 217358, Tx bytes = 326031804
+  Rx packets = 217350, Rx bytes = 326019804
+  Lost packets = 8, loss = 0.00368056 %
+  Last packet received at 108.248 s
+  Average delay = 24.646 ms
+  Throughput = 24.3644 Mbps
+Flow 10.54.7.2 -> 10.54.1.2
+  Tx packets = 108815, Tx bytes = 5659840
+  Rx packets = 108810, Rx bytes = 5659580
+  Lost packets = 5, loss = 0.00459495 %
+  Last packet received at 108.228 s
+  Average delay = 19.2396 ms
+  Throughput = 0.423179 Mbps
+
+Packets sent on each router link
+  R1 -> R2 : 41646
+  R2 -> R1 : 20927
+  R2 -> R4 : 41601
+  R4 -> R2 : 20882
+  R4 -> R7 : 41606
+  R7 -> R4 : 20887
+  R1 -> R3 : 175763
+  R3 -> R1 : 87934
+  R3 -> R5 : 175757
+  R5 -> R3 : 87933
+  R5 -> R6 : 175754
+  R6 -> R5 : 87938
+  R6 -> R7 : 175762
+  R7 -> R6 : 87946

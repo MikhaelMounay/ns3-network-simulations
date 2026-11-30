@@ -1,0 +1,37 @@
+$ ./ns3 run scratch/q2c
+MaxBytes      = 67108864 bytes (64 MiB)
+BytesReceived = 67108864 bytes
+
+FlowMonitor summary
+Flow 10.22.1.2 -> 10.22.6.2
+  Tx packets = 46349, Tx bytes = 69519016
+  Rx packets = 46349, Rx bytes = 69519016
+  Lost packets = 0, loss = 0 %
+  Last packet received at 19.8924 s
+  Average delay = 23.7247 ms
+  Throughput = 29.7529 Mbps
+Flow 10.22.6.2 -> 10.22.1.2
+  Tx packets = 23176, Tx bytes = 1205156
+  Rx packets = 23176, Rx bytes = 1205156
+  Lost packets = 0, loss = 0 %
+  Last packet received at 19.8803 s
+  Average delay = 12.1056 ms
+  Throughput = 0.516706 Mbps
+
+Packets sent on each router link
+  R1 -> R2 : 0
+  R2 -> R1 : 23176
+  R1 -> R3 : 46349
+  R3 -> R1 : 0
+  R2 -> R3 : 0
+  R3 -> R2 : 0
+  R2 -> R4 : 0
+  R4 -> R2 : 23176
+  R3 -> R5 : 46349
+  R5 -> R3 : 0
+  R4 -> R5 : 0
+  R5 -> R4 : 0
+  R4 -> R6 : 0
+  R6 -> R4 : 23176
+  R5 -> R6 : 46349
+  R6 -> R5 : 0

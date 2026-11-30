@@ -1,0 +1,60 @@
+$ tcpdump -nn -v -e -r fq-3000-lanB-3-0.pcap
+reading from file fq-3000-lanB-3-0.pcap, link-type EN10MB (Ethernet), snapshot length 65535
+02:00:02.004877 00:00:00:00:00:05 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 64: Ethernet (len 6), IPv4 (len 4), Request who-has 10.66.3.2 (ff:ff:ff:ff:ff:ff) tell 10.66.3.1, length 50
+02:00:02.004899 00:00:00:00:00:07 > 00:00:00:00:00:05, ethertype ARP (0x0806), length 64: Ethernet (len 6), IPv4 (len 4), Reply 10.66.3.2 is-at 00:00:00:00:00:07, length 50
+02:00:02.004899 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 0, offset 0, flags [+], proto UDP (17), length 900)
+    10.66.1.2.49153 > 10.66.3.2.9: UDP, length 3000
+02:00:02.004974 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 0, offset 880, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:02.005018 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 0, offset 1376, flags [+], proto UDP (17), length 900)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:03.000855 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 1, offset 0, flags [+], proto UDP (17), length 900)
+    10.66.1.2.49153 > 10.66.3.2.9: UDP, length 3000
+02:00:03.000938 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 1, offset 880, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:03.001082 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 1, offset 1376, flags [+], proto UDP (17), length 900)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:03.001165 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 1, offset 2256, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:03.001209 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 294: (tos 0x0, ttl 61, id 1, offset 2752, flags [none], proto UDP (17), length 276)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:03.007307 00:00:00:00:00:07 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 64: Ethernet (len 6), IPv4 (len 4), Request who-has 10.66.3.1 (ff:ff:ff:ff:ff:ff) tell 10.66.3.2, length 50
+02:00:03.007307 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype ARP (0x0806), length 64: Ethernet (len 6), IPv4 (len 4), Reply 10.66.3.1 is-at 00:00:00:00:00:05, length 50
+02:00:03.007807 00:00:00:00:00:07 > 00:00:00:00:00:05, ethertype IPv4 (0x0800), length 3046: (tos 0x0, ttl 64, id 0, offset 0, flags [none], proto UDP (17), length 3028)
+    10.66.3.2.9 > 10.66.1.2.49153: UDP, length 3000
+02:00:04.000855 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 2, offset 0, flags [+], proto UDP (17), length 900)
+    10.66.1.2.49153 > 10.66.3.2.9: UDP, length 3000
+02:00:04.000938 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 2, offset 880, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:04.001082 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 2, offset 1376, flags [+], proto UDP (17), length 900)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:04.001165 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 2, offset 2256, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:04.001209 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 294: (tos 0x0, ttl 61, id 2, offset 2752, flags [none], proto UDP (17), length 276)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:04.001785 00:00:00:00:00:07 > 00:00:00:00:00:05, ethertype IPv4 (0x0800), length 3046: (tos 0x0, ttl 64, id 1, offset 0, flags [none], proto UDP (17), length 3028)
+    10.66.3.2.9 > 10.66.1.2.49153: UDP, length 3000
+02:00:05.000855 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 3, offset 0, flags [+], proto UDP (17), length 900)
+    10.66.1.2.49153 > 10.66.3.2.9: UDP, length 3000
+02:00:05.000938 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 3, offset 880, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:05.001082 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 3, offset 1376, flags [+], proto UDP (17), length 900)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:05.001165 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 3, offset 2256, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:05.001209 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 294: (tos 0x0, ttl 61, id 3, offset 2752, flags [none], proto UDP (17), length 276)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:05.001785 00:00:00:00:00:07 > 00:00:00:00:00:05, ethertype IPv4 (0x0800), length 3046: (tos 0x0, ttl 64, id 2, offset 0, flags [none], proto UDP (17), length 3028)
+    10.66.3.2.9 > 10.66.1.2.49153: UDP, length 3000
+02:00:06.000855 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 4, offset 0, flags [+], proto UDP (17), length 900)
+    10.66.1.2.49153 > 10.66.3.2.9: UDP, length 3000
+02:00:06.000938 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 4, offset 880, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:06.001082 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 918: (tos 0x0, ttl 61, id 4, offset 1376, flags [+], proto UDP (17), length 900)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:06.001165 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 534: (tos 0x0, ttl 61, id 4, offset 2256, flags [+], proto UDP (17), length 516)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:06.001209 00:00:00:00:00:05 > 00:00:00:00:00:07, ethertype IPv4 (0x0800), length 294: (tos 0x0, ttl 61, id 4, offset 2752, flags [none], proto UDP (17), length 276)
+    10.66.1.2 > 10.66.3.2: ip-proto-17
+02:00:06.001785 00:00:00:00:00:07 > 00:00:00:00:00:05, ethertype IPv4 (0x0800), length 3046: (tos 0x0, ttl 64, id 3, offset 0, flags [none], proto UDP (17), length 3028)
+    10.66.3.2.9 > 10.66.1.2.49153: UDP, length 3000

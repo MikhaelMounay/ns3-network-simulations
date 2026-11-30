@@ -1,0 +1,24 @@
++0.000000000s 0 node=0, no entry for 10.44.7.20 -- send arp request
++0.006000000s 0 ArpL3Protocol:SendArpRequest(0x564b72b49ce0, 0x564b72ae8f50, 10.44.7.20)
++0.006000000s 0 ARP: sending request from node 0 || src: 02-06-00:00:00:00:00:01 / 10.44.7.10 || dst: 02-06-ff:ff:ff:ff:ff:ff / 10.44.7.20
++0.006028800s 1 ARP: received request node=1, got request from 10.44.7.10 for address 10.44.7.20; we have addresses: 
++0.006028800s 1 node=1, got request from 10.44.7.10 -- send reply
++0.006028800s 1 ArpL3Protocol:SendArpReply(0x564b72b33b80, 0x564b72ae8e70, 10.44.7.20, 10.44.7.10, 00-06-00:00:00:00:00:01)
++0.006028800s 1 ARP: sending reply from node 1|| src: 02-06-00:00:00:00:00:03 / 10.44.7.20 || dst: 00-06-00:00:00:00:00:01 / 10.44.7.10
++0.006058600s 0 ARP: received reply node=0, got reply from 10.44.7.20 for address 10.44.7.10; we have addresses: 
++0.006058600s 0 node=0, got reply from 10.44.7.20 for waiting entry -- flush
++0.006058600s 0 node=0, alive entry for 10.44.7.20 valid -- send
++0.006099200s 1 node=1, no entry for 10.44.7.10 -- send arp request
++0.014099200s 1 ArpL3Protocol:SendArpRequest(0x564b72b33b80, 0x564b72ae8e70, 10.44.7.10)
++0.014099200s 1 ARP: sending request from node 1 || src: 02-06-00:00:00:00:00:03 / 10.44.7.20 || dst: 02-06-ff:ff:ff:ff:ff:ff / 10.44.7.10
++0.014128000s 0 ARP: received request node=0, got request from 10.44.7.20 for address 10.44.7.10; we have addresses: 
++0.014128000s 0 node=0, got request from 10.44.7.20 -- send reply
++0.014128000s 0 ArpL3Protocol:SendArpReply(0x564b72b49ce0, 0x564b72ae8f50, 10.44.7.10, 10.44.7.20, 00-06-00:00:00:00:00:03)
++0.014128000s 0 ARP: sending reply from node 0|| src: 02-06-00:00:00:00:00:01 / 10.44.7.10 || dst: 00-06-00:00:00:00:00:03 / 10.44.7.20
++0.014157800s 1 ARP: received reply node=1, got reply from 10.44.7.10 for address 10.44.7.20; we have addresses: 
++0.014157800s 1 node=1, got reply from 10.44.7.10 for waiting entry -- flush
++0.014157800s 1 node=1, alive entry for 10.44.7.10 valid -- send
+Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 0 TTL = 64
++0.800000000s 0 node=0, alive entry for 10.44.7.20 valid -- send
++0.800039600s 1 node=1, alive entry for 10.44.7.10 valid -- send
+Received Echo Reply size  = 80 bytes from 10.44.7.20 id =  48879 seq = 1 TTL = 64
